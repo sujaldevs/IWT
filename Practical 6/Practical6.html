@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <center>
+    <h1>STUDENT REGISTRATION FORM</h1>
+    </center>
+    <hr>
+
+    <form>
+
+        <h2>Personal Details</h2>
+
+        Full Name:
+        <input type="text" name="fullname" required
+        minlength="3" maxlength="50" pattern="[A-Za-z ]+">
+        <br><br>
+
+        Email:
+        <input type="email" name="email" required maxlength="100">
+        <br><br>
+
+        <label for="pwd">Password:</label>
+        <input type="password" name="pwd" id="pwd" required
+        minlength="8" maxlength="20"
+        pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,20}"
+        title="Password must contain uppercase, lowercase and a number">
+        <br><br>
+
+        Phone Number:
+        <input type="tel" name="phone" required
+        pattern="[0-9]{10}" maxlength="10"
+        title="Enter a 10-digit phone number">
+        <br><br>
+
+        Age:
+        <input type="number" name="age" required min="16" max="100">
+        <br><br>
+
+        Date of Birth:
+        <input type="date" name="dob" required max="2026-10-27">
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <h2>Parent Details</h2>
+
+        Father's Name:
+        <input type="text" name="fathername" required
+        minlength="3" maxlength="50" pattern="[A-Za-z ]+">
+        <br><br>
+
+        Father's Phone Number:
+        <input type="tel" name="fatherphone" required
+        pattern="[0-9]{10}" maxlength="10">
+        <br><br>
+
+        Mother's Name:
+        <input type="text" name="mothername" required
+        minlength="3" maxlength="50" pattern="[A-Za-z ]+">
+        <br><br>
+
+        Mother's Phone Number:
+        <input type="tel" name="motherphone" required
+        pattern="[0-9]{10}" maxlength="10">
+        <br><br>
+
+        <h2>10th Class Details</h2>
+
+        School Name:
+        <input type="text" name="school10" required
+        minlength="2" maxlength="100">
+        <br><br>
+
+        Marks Obtained:
+        <input type="number" name="marks10" required min="0" max="1000">
+        <br><br>
+
+        Percentage:
+        <input type="number" step="0.01" name="percentage10"
+        required min="0" max="100">
+        <br><br>
+
+        Grade:
+        <input type="text" name="grade10" required
+        minlength="1" maxlength="5">
+        <br><br>
+
+        <h2>12th Class Details</h2>
+
+        School Name:
+        <input type="text" name="school12" required
+        minlength="2" maxlength="100">
+        <br><br>
+
+        Marks Obtained:
+        <input type="number" name="marks12" required min="0" max="1000">
+        <br><br>
+
+        Percentage:
+        <input type="number" step="0.01" name="percentage12"
+        required min="0" max="100">
+        <br><br>
+
+        Grade:
+        <input type="text" name="grade12" required
+        minlength="1" maxlength="5">
+        <br><br>
+
+        <h2>Course Details</h2>
+
+        Course:
+        <select name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="bca">BCA</option>
+            <option value="btech">B.Tech</option>
+            <option value="bba">BBA</option>
+            <option value="bsc">B.Sc</option>
+        </select>
+        <br><br>
+
+        <h2>Other Details</h2>
+
+        Hobbies:
+        <input type="checkbox" name="hobby" value="Reading"> Reading
+        <input type="checkbox" name="hobby" value="Sports"> Sports
+        <input type="checkbox" name="hobby" value="Music"> Music
+        <input type="checkbox" name="hobby" value="Coding"> Coding
+        <br><br>
+
+        Address:
+        <br>
+        <textarea name="address" rows="5" cols="40"
+        required minlength="10" maxlength="250"></textarea>
+        <br><br>
+
+        Upload Photo:
+        <input type="file" name="fil" id="profile-pic"
+        accept="image/*" required>
+        <br><br>
+
+        <input type="checkbox" name="terms" required>
+        I agree to the terms and conditions.
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+    <hr>
+
+</body>
+</html>
