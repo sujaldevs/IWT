@@ -1,0 +1,39 @@
+/* External CSS */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f2;
+    margin: 25px;
+}
+
+/* Header styling */
+header {
+    background-color: #d9eaf7;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+/* Element selector */
+h3 {
+    color: #a34b24;
+    font-size: 21px;
+}
+
+/* Class selector */
+.external {
+    color: #176b55;
+    font-size: 18px;
+    font-family: Georgia, serif;
+}
+
+/* Footer styling */
+.footer-text {
+    text-align: center;
+    font-size: 14px;
+    color: #666666;
+}
+
+/* Universal selector */
+* {
+    line-height: 1.5;
+}

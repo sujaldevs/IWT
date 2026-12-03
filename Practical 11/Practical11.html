@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2ff;
+            color: #263238;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Element Selector */
+        h1 {text-align: center;
+            color: #4338ca; }
+
+        /* Class Selector */
+        .profile-card {
+            background-color: white;
+            max-width: 650px;
+            margin: 20px auto;
+            padding: 25px;
+            border: 2px solid #c7d2fe;
+            border-radius: 12px;
+        }
+        /* ID Selector */
+        #student-name {
+            color: #047857;
+            text-align: center;
+            font-size: 28px;
+        }
+        /* Attribute Selector */
+        input[type="email"] {
+            background-color: #fef9c3;
+            padding: 10px;
+            border: 1px solid #d4d4d4;
+            border-radius: 5px;
+            width: 90%;
+        }
+        /* Combined Selector */
+        .profile-card p {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        /* Specificity Demonstration */
+        p {
+            color: blue;
+        }
+        .highlight {
+            color: red;
+        }
+        #special {
+            color: purple;
+        }
+        /* Inheritance Demonstration */
+        .personal-details {
+            color: #475569;
+            font-size: 16px;
+        }
+        /* Footer Styling */
+        footer {
+            text-align: center;
+            color: #64748b;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Student Profile</h1>
+        <p style="text-align: center;">
+            Welcome to my personal webpage
+        </p>
+    </header>
+
+    <main>
+        <section class="profile-card">
+
+            <h2 id="student-name">Sujal Goyal</h2>
+
+            <hr>
+
+            <h3>Academic Information</h3>
+
+            <div class="personal-details">
+                <p><strong>Roll Number:</strong> 2610990595</p>
+                <p><strong>Course:</strong> B.Tech Computer Science</p>
+                <p><strong>University:</strong> Chitkara University</p>
+                <p><strong>Semester:</strong> First Semester</p>
+            </div>
+
+            <h3>Contact Information:8708925244</h3>
+
+            <p><strong>Email Address:</strong></p>
+            <input type="email"
+                   value="sujalgoyal08@gmail.com"
+                   readonly>
+
+            <h3>My Interests</h3>
+
+            <p>I enjoy learning programming and web development.</p>
+
+            <h3>CSS Selector Examples</h3>
+
+            <p>This paragraph uses an element selector.</p>
+
+            <p class="highlight">
+                This paragraph uses a class selector.
+            </p>
+
+            <p id="special" class="highlight">
+                This paragraph demonstrates CSS specificity.
+            </p>
+
+            <h3>Inheritance Example</h3>
+
+            <div class="personal-details">
+                <p>
+                    This paragraph inherits its text color
+                    from the parent div.
+                </p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 My Student Profile | IWT Practical</p>
+    </footer>
+
+</body>
+</html>
